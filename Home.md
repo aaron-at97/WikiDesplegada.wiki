@@ -11,18 +11,11 @@
 
 ## Sistema de negocio
 
-
+* [Sistema de negocio](https://github.com/aaron-at97/WikiDesplegada/wiki/Sistema-de-negocio)
 
 ## Infraestructura de apoyo al desarrollo
 
-* Repositorio de proyectos
-* Mecanismos de comunicación
-* Herramientas de documentación
-> * ¿Dónde buscarlo?
-> * Formatos de entrada y salida
-> * Herramientas para crear la documentación
-* Herramienta de control de versiones
-* Herramienta de seguimiento de errores
+
 
 ## Tipología de proyecto
 
