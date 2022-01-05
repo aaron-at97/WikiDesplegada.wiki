@@ -14,8 +14,6 @@
 
 ## Sistema de negocio
 
-[First Sprint Planning (13-04-2021)](https://github.com/aaron-at97/proyectoBookiernes/wiki/first_sprint_planning)
-
 * Productos o servicios ofrecidos
 > * tipos de contratos, si los hay
 * Costo para los usuarios
