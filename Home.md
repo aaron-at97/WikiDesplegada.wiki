@@ -23,10 +23,11 @@
 
 ## Comunidad
 
-* Tamaño (pequeño: menos de 51; mediano: 51-250; grande: más de 250)
-* Medios para el sistema de donaciones u otro tipo de contribución.
+* [Comunidad](https://github.com/aaron-at97/WikiDesplegada/wiki/Comunidad)
 
 ## Algunas curiosidades adicionales
+
+* [Algunas curiosidades adicionales](https://github.com/aaron-at97/WikiDesplegada/wiki/Algunas-curiosidades-adicionales)
 
 * Lenguaje de programación
 * Tamaño del equipo de desarrollo actual
