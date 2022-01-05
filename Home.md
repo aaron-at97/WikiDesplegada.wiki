@@ -29,11 +29,6 @@
 
 * [Algunas curiosidades adicionales](https://github.com/aaron-at97/WikiDesplegada/wiki/Algunas-curiosidades-adicionales)
 
-* Lenguaje de programación
-* Tamaño del equipo de desarrollo actual
-* Resultados obtenidos
-> * Número de líneas de código fuente
-> * Número de archivos
 
 ## Evaluación personal final
 
