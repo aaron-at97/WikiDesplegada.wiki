@@ -5,12 +5,12 @@
 > *  requerimientos funcionales
 > *  página de inicio
 > *  etc.
-*  Objetivos y motivaciones
-*  Un poco de historia y estado reciente
-*  Estado actual
-> *  versión estable actual y fecha
-> *  etc.
 
+* [Objetivos y motivaciones ](https://github.com/aaron-at97/WikiDesplegada/wiki/Objetivos-y-motivaciones )
+
+* [Un poco de historia y estado reciente](https://github.com/aaron-at97/WikiDesplegada/wiki/Un-poco-de-historia-y-estado-reciente)
+
+* [Estado actual](https://github.com/aaron-at97/WikiDesplegada/wiki/Estado-actual)
 
 ## Sistema de negocio
 
