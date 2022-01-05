@@ -19,6 +19,7 @@
 
 ## Tipología de proyecto
 
+* [Tipología de proyecto](https://github.com/aaron-at97/WikiDesplegada/wiki/Tipología-de-proyecto)
 
 ## Comunidad
 
