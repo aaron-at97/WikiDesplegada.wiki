@@ -1,8 +1,8 @@
 # Git documentació
 
 *  Descripción del Proyecto
-> *  requerimientos funcionales
-Git es un software para rastrear cambios en cualquier conjunto de archivos , generalmente utilizado para coordinar el trabajo entre programadores que desarrollan código fuente en colaboración durante el desarrollo del software . Sus objetivos incluyen la velocidad, la integridad de los datos y la compatibilidad con flujos de trabajo distribuidos y no lineales (miles de ramas paralelas que se ejecutan en diferentes sistemas).
+
+> Git es un software para rastrear cambios en cualquier conjunto de archivos , generalmente utilizado para coordinar el trabajo entre programadores que desarrollan código fuente en colaboración durante el desarrollo del software . Sus objetivos incluyen la velocidad, la integridad de los datos y la compatibilidad con flujos de trabajo distribuidos y no lineales (miles de ramas paralelas que se ejecutan en diferentes sistemas).
 
 > *  Página Oficial
 https://git-scm.com/
