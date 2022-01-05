@@ -1,10 +1,11 @@
 # Git documentació
 
-## Contextualización
 *  Descripción del Proyecto
 > *  requerimientos funcionales
 > *  página de inicio
 > *  etc.
+
+## Contextualización
 
 * [Objetivos y motivaciones ](https://github.com/aaron-at97/WikiDesplegada/wiki/Objetivos-y-motivaciones )
 
