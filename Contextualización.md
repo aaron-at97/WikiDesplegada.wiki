@@ -1,2 +1,3 @@
-## versión estable actual y fecha
-## etc.
+## Objetivos y motivaciones
+## Un poco de historia y estado reciente
+## Estado actual
