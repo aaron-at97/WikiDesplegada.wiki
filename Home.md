@@ -7,11 +7,7 @@
 
 ## Contextualización
 
-* [Objetivos y motivaciones ](https://github.com/aaron-at97/WikiDesplegada/wiki/Objetivos-y-motivaciones )
-
-* [Un poco de historia y estado reciente](https://github.com/aaron-at97/WikiDesplegada/wiki/Un-poco-de-historia-y-estado-reciente)
-
-* [Estado actual](https://github.com/aaron-at97/WikiDesplegada/wiki/Estado-actual)
+* [Contextualización](https://github.com/aaron-at97/WikiDesplegada/wiki/Contextualización)
 
 ## Sistema de negocio
 
