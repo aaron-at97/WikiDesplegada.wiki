@@ -1,3 +1,3 @@
-## Objetivos y motivaciones
-## Un poco de historia y estado reciente
+## Objetivos
+## Un poco de historia
 ## Estado actual
