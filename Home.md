@@ -32,7 +32,7 @@
 
 ## Evaluación personal final
 
-* Opinión personal sobre los diferentes puntos tratados
+* [Evaluación personal final](https://github.com/aaron-at97/WikiDesplegada/wiki/Evaluación-personal-final)
 
 ## Comparativa
 
