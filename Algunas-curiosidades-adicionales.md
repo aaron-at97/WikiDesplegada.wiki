@@ -21,8 +21,11 @@ Actualmente hay 1505 personas que han contribuido en el proyecto
 Los líderes comunitarios responsables de la aplicación en git@sfconservancy.org , o individualmente:
 
 Ævar Arnfjörð Bjarmason avarab@gmail.com
+
 Christian Couder christian.couder@gmail.com
+
 Jeff King peff@peff.net
+
 Junio ​​C Hamano gitster@pobox.com
 
 ## Resultados obtenidos
