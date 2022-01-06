@@ -24,7 +24,3 @@ Christian Couder christian.couder@gmail.com
 Jeff King peff@peff.net
 
 Junio ​​C Hamano gitster@pobox.com
-
-## Resultados obtenidos
-* Número de líneas de código fuente
-* Número de archivos
