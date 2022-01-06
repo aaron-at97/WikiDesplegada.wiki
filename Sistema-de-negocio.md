@@ -1,9 +1,11 @@
-## Productos o servicios ofrecidos
-* tipos de contratos, si los hay
-## Costo para los usuarios
 ## Método de financiación
-## Modelo de negocio y fuente de ingresos
+
+* Coste para los usuarios
+
+El código fuente de Git es gratuito y todo el mundo puede descargarlo, personalizarlo y distribuirlo. Lo que proporciona a usuarios de todo el mundo acceso a tecnología móvil que antes estaba fuera desu alcance.
+
 ## Licencias y sus implicaciones
+
 
 * Libre y de código abierto
 
