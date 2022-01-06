@@ -1,24 +1,19 @@
 ## Lenguaje de programación
-C
-49.9%
+
+C 49.9%
  
-Shell
-36.8%
+Shell 36.8%
  
-Perl
-6.0%
+Perl 6.0%
  
-Tcl
-4.3%
+Tcl 4.3%
  
-Python
-0.9%
+Python 0.9%
  
-Makefile
-0.8%
+Makefile 0.8%
  
-Other
-1.3%
+Other 1.3%
+
 ## Tamaño del equipo de desarrollo actual
 ## Resultados obtenidos
 * Número de líneas de código fuente
