@@ -18,4 +18,8 @@ Torvalds entregó el mantenimiento el 26 de julio de 2005 a Junio ​​Hamano, 
 
 ## Estado actual
 
-
+| Versión | Fecha de lanzamiento original | Última versión (parche) | Fecha de lanzamiento (del parche) | Cambios notables |			
+|---|---|---|---|---| 
+| 2,32 | 06/06/2021 | - | - |	
+| 2,33 | 2021-08-16 | 2.33.1 | 2021-10-12 | 
+| 2,34 | 15/11/2021 | - | - |
