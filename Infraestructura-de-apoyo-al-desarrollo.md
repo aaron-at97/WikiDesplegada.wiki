@@ -1,5 +1,6 @@
 ## Repositorio de proyectos
 
+> El árbol de fuentes de Git se encuentra en un repositorio de Git alojado por Github.
 > https://github.com/git/git
 
 ## Mecanismos de comunicación
