@@ -5,6 +5,8 @@
 
 ## Mecanismos de comunicación
 
+La documentación es excepcional y para nada escasa, ya que incluye libros, tutoriales y sitios web especializados, así como podcasts y tutoriales en vídeo.
+
 ## Herramientas de documentación
 
 * ¿Dónde buscarlo?
