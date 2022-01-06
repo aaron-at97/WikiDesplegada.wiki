@@ -6,9 +6,9 @@ El desarrollo de Git comenzó en abril de 2005, después de que muchos desarroll
 
 Linus Torvalds quería un sistema distribuido que pudiera usar como BitKeeper, pero ninguno de los sistemas gratuitos disponibles satisfacía sus necesidades. Torvalds citó un ejemplo de un sistema de gestión de control de fuente que necesita 30 segundos para aplicar un parche y actualizar todos los metadatos asociados, y señaló que esto no se adaptaría a las necesidades del desarrollo del kernel de Linux, donde la sincronización con otros mantenedores podría requerir 250 acciones de este tipo en una vez. Para su criterio de diseño, especificó que el parcheo no debería tomar más de tres segundos, y agregó tres goles más:
 
-> Tome el sistema de versiones concurrentes (CVS) como ejemplo de lo que no se debe hacer; en caso de duda, tome la decisión exactamente opuesta.
-> Admite un flujo de trabajo distribuido similar a BitKeeper.
-> Incluya salvaguardias muy sólidas contra la corrupción, ya sea accidental o malintencionada.
+* Tome el sistema de versiones concurrentes (CVS) como ejemplo de lo que no se debe hacer; en caso de duda, tome la decisión exactamente opuesta.
+* Admite un flujo de trabajo distribuido similar a BitKeeper.
+* Incluya salvaguardias muy sólidas contra la corrupción, ya sea accidental o malintencionada.
 
 Estos criterios eliminaron todos los sistemas de control de versiones en uso en ese momento, por lo que inmediatamente después del lanzamiento de desarrollo del kernel de Linux 2.6.12-rc2, Torvalds se propuso escribir el suyo propio.
 
