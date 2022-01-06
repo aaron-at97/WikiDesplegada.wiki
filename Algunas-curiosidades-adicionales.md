@@ -14,7 +14,9 @@ Makefile 0.8%
  
 Other 1.3%
 
-## Tamaño del equipo de desarrollo actual
+## Contribuidores Git
+Actualmente hay 1505 personas que han contribuido en el proyecto
+
 ## Resultados obtenidos
 * Número de líneas de código fuente
 * Número de archivos
