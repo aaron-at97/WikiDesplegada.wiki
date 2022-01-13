@@ -6,9 +6,13 @@
 ## Mecanismos de comunicación
 
 * Lista correo
+
 > https://github.com/git-for-windows/git/issues
+
 > https://groups.google.com/g/git-users
+
 > https://groups.google.com/g/git-packagers
+
 > https://groups.google.com/g/git-for-windows
 
 * Informe de errores
@@ -22,6 +26,8 @@
 
 * Canal IRC
 > Si las páginas de manual y este libro no son suficientes y necesita ayuda en persona, puede probar el canal #git en el servidor IRC de Libera Chat ( irc.libera.chat ). Estos canales se llenan regularmente con cientos de personas que conocen muy bien Git y, a menudo, están dispuestas a ayudar.
+
+https://libera.chat/guides/connect
 
 > ## Herramientas de documentación
 
