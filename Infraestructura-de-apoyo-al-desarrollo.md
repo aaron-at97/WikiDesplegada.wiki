@@ -28,8 +28,8 @@ La documentación es excepcional y para nada escasa, ya que incluye libros, tuto
 
 ## Herramienta de seguimiento de errores
 
-Los errores en git se pueden informar directamente a la lista de correo (ver arriba para más detalles). Tenga en cuenta que no necesita suscribirse a la lista para enviarle. Puede ayudarnos intentando reproducir el error en la última versión lanzada de git, o si está dispuesto a compilar git desde la fuente, la siguiente rama . A veces, un intento de corrección puede estar pendiente en esta rama, en cuyo caso se agradecerán sus comentarios sobre si la solución funcionó para usted.
+> Los errores en git se pueden informar directamente a la lista de correo (ver arriba para más detalles). Tenga en cuenta que no necesita suscribirse a la lista para enviarle. Puede ayudarnos intentando reproducir el error en la última versión lanzada de git, o si está dispuesto a compilar git desde la fuente, la siguiente rama . A veces, un intento de corrección puede estar pendiente en esta rama, en cuyo caso se agradecerán sus comentarios sobre si la solución funcionó para usted.
 
-Si está utilizando git 2.27.0 o posterior, puede ejecutar git bugreport en el repositorio donde observó el error, lo que genera una plantilla para guiarlo a través de la escritura de un informe de error útil y recopila información de diagnóstico sobre su entorno.
+> Si está utilizando git 2.27.0 o posterior, puede ejecutar git bugreport en el repositorio donde observó el error, lo que genera una plantilla para guiarlo a través de la escritura de un informe de error útil y recopila información de diagnóstico sobre su entorno.
 
-Los errores relacionados con este sitio web se pueden informar en su rastreador de problemas . Los errores relacionados con el contenido del libro "Pro Git" se pueden informar en su rastreador de problemas .
+> Los errores relacionados con este sitio web se pueden informar en su rastreador de problemas . Los errores relacionados con el contenido del libro "Pro Git" se pueden informar en su rastreador de problemas .
