@@ -33,7 +33,7 @@ https://git-scm.com/
 
 ## Tipología de proyecto
 
-* [Tipología de proyecto](https://github.com/aaron-at97/WikiDesplegada/wiki/Tipología-de-proyecto)
+* [Tipología de proyecto](https://github.com/aaron-at97/WikiDesplegada/wiki/Tipologia-de-proyecto)
 
 ## Comunidad
 
@@ -46,7 +46,7 @@ https://git-scm.com/
 
 ## Evaluación personal final
 
-* [Evaluación personal final](https://github.com/aaron-at97/WikiDesplegada/wiki/Evaluación-personal-final)
+* [Evaluación personal final](https://github.com/aaron-at97/WikiDesplegada/wiki/Evaluacion-personal-final)
 
 ## Comparativa
 
