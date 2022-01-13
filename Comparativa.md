@@ -1,6 +1,6 @@
 ## 1. Con otros productos de la competencia FOSS
 * Ej: Drupal vs. Joomla vs. Wordpress
-* Situaciones en las que cada uno podría ser el más apropiado
+### Situaciones en las que cada uno podría ser el más apropiado
 
 * Debes decantarte por Git cuando…
 
