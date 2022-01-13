@@ -1,9 +1,8 @@
 # Git documentació
 
 *  Wiki desarrollada y desplegada:
-![Creative Commons](https://github.com/aaron-at97/WikiDesplegada/blob/main/images/commons.png)
 
-[![Creative Commons](https://github.com/aaron-at97/WikiDesplegada/blob/main/images/commons.png)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+[![Creative Commons](https://github.com/aaron-at97/WikiDesplegada/blob/main/images/creativecommons.png)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 Aarón Arenas | Sergi Sabaté
 ------------ | ------------
