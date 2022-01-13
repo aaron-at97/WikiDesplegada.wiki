@@ -1,7 +1,8 @@
 # Git documentació
 
 *  Wiki desarrollada y desplegada:
-![Creative commons](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+[![Creative Commons](/creativecommons.png =165x)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 Aarón Arenas | Sergi Sabaté
 ------------ | ------------
