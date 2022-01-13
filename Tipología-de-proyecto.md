@@ -1,15 +1,13 @@
 ## Modelo de desarrollo de proyectos
 
 ### Proyecto Comunitario
-
-## Organización y estructura social, toma de decisiones y política de contribución
-
 Como evolución natural de un proyecto monárquico, que se rige
 por un número importante de colaboradores
 
 
 Enfocados en una contratación continua para avanzar en el proyecto
 
+## Organización y estructura social, toma de decisiones y política de contribución
 
 ### Organización
 
