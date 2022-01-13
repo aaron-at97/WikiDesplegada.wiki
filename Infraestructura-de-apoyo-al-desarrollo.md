@@ -10,7 +10,12 @@
 ## Herramientas de documentación
 
 La documentación es excepcional y para nada escasa, ya que incluye libros, tutoriales y sitios web especializados, así como podcasts y tutoriales en vídeo.
+
 Link: https://git-scm.com/doc
+
+Contribuyendo a Git
+El directorio de documentación en el código fuente de Git tiene varios archivos de interés para los desarrolladores que buscan ayudar a contribuir. Después de leer las pautas de codificación , puede aprender cómo enviar parches . Si recién está comenzando, puede leer el tutorial Mi primera contribución . Para aquellos que buscan involucrarse más profundamente, hay un tutorial para los mantenedores de Git.
+
 * ¿Dónde buscarlo?
 
 * Formatos de entrada y salida
