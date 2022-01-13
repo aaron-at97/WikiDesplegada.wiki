@@ -17,6 +17,12 @@ La documentación es excepcional y para nada escasa, ya que incluye libros, tuto
 
 ## Herramienta de control de versiones
 
-> Git, que presenta una arquitectura distribuida, es un ejemplo de DVCS (sistema de control de versiones distribuido, por sus siglas en inglés). En lugar de tener un único espacio para todo el historial de versiones del software, como sucede de manera habitual en los sistemas de control de versiones antaño populares, como CVS o Subversion (también conocido como SVN), en Git, la copia de trabajo del código de cada desarrollador es también un repositorio que puede albergar el historial completo de todos los cambios.
+> El sistema de control de versiones, le permite a los usuarios llevar un control de los cambios realizados en proyectos y además colaborar en ellos.
+
+> Al utilizar este sistema, los desarrolladores pueden trabajar juntos en un mismo proyecto, con tareas separadas, las cuales luego pueden combinar.
+
+> Algo también muy importante, es que pueden ver el historial de cambios realizados, saber quién los realizó, cuándo y por qué.
+
+> Además, también es posible volver a un cierto momento en la historia de un proyecto o utilizar/cambiar código que fue creado en cualquier punto de éste.
 
 ## Herramienta de seguimiento de errores
