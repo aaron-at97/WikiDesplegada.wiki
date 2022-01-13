@@ -22,22 +22,24 @@
 * Informes de problemas de seguridad
 
 > Los problemas que son relevantes para la seguridad deben divulgarse de forma privada a la lista de correo. 
-> [Gmail de contacto:](https://github.com/git/git-scm.com/issues)
+
+> [Gmail de contacto](https://github.com/git/git-scm.com/issues)
  
 * Boletin informativo
 
-> [Web de boletin:](https://git.github.io/rev_news/rev_news/)
+> [Web de boletin](https://git.github.io/rev_news/rev_news/)
 
 * Canal IRC
 > Estos canales se llenan regularmente con cientos de personas que conocen muy bien Git y, a menudo, están dispuestas a ayudar.
-> [Canal IRC:](https://libera.chat/guides/connect)
+
+> [Canal IRC](https://libera.chat/guides/connect)
 
 
 ## Herramientas de documentación
 
 La documentación es excepcional y para nada escasa, ya que incluye libros, tutoriales y sitios web especializados, así como podcasts y tutoriales en vídeo.
 
-> [Link:](https://git-scm.com/doc)
+> [Link](https://git-scm.com/doc)
 
 * Contribuyendo a Git
 
