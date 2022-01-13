@@ -1,5 +1,10 @@
 # Git documentació
 
+
+Aarón Arenas | Sergi Sabate
+------------ | ------------
+https://github.com/aaron-at97 | https://github.com/
+
 *  Descripción del Proyecto
 
 > Hoy en día, Git es, con diferencia, el sistema de control de versiones moderno más utilizado del mundo. Git es un proyecto de código abierto. Un asombroso número de proyectos de software dependen de Git para el control de versiones, incluidos proyectos comerciales y de código abierto. Los desarrolladores que han trabajado con Git cuentan con una buena representación en la base de talentos disponibles para el desarrollo de software, y este sistema funciona a la perfección en una amplia variedad de sistemas operativos e IDE (entornos de desarrollo integrados).
