@@ -4,13 +4,26 @@
 > https://github.com/git/git
 
 ## Mecanismos de comunicación
-Lista correo https://groups.google.com/g/git-for-windows
-Bug Reporting
-Reporting Security Issues
-Boletin informativo
 
+* Lista correo
+> https://github.com/git-for-windows/git/issues
+> https://groups.google.com/g/git-users
+> https://groups.google.com/g/git-packagers
+> https://groups.google.com/g/git-for-windows
 
-## Herramientas de documentación
+* Informe de errores
+> https://github.com/git/git-scm.com/issues
+
+* Informes de problemas de seguridad
+> Los problemas que son relevantes para la seguridad deben divulgarse de forma privada a la lista de correo. 
+> Gmail de contacto: git-security@googlegroups.com
+* Boletin informativo
+> Web de boletin: https://git.github.io/rev_news/rev_news/
+
+* Canal IRC
+> Si las páginas de manual y este libro no son suficientes y necesita ayuda en persona, puede probar el canal #git en el servidor IRC de Libera Chat ( irc.libera.chat ). Estos canales se llenan regularmente con cientos de personas que conocen muy bien Git y, a menudo, están dispuestas a ayudar.
+
+> ## Herramientas de documentación
 
 La documentación es excepcional y para nada escasa, ya que incluye libros, tutoriales y sitios web especializados, así como podcasts y tutoriales en vídeo.
 
