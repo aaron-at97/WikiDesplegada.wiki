@@ -1,6 +1,6 @@
 ## Modelo de desarrollo de proyectos
 
-> Projecto Comunitario
+### Projecto Comunitario
 
 ## Organización y estructura social, toma de decisiones y política de contribución
 
