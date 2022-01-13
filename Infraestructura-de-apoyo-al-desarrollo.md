@@ -25,7 +25,7 @@
 > Web de boletin: https://git.github.io/rev_news/rev_news/
 
 * Canal IRC
-> Si las páginas de manual y este libro no son suficientes y necesita ayuda en persona, puede probar el canal #git en el servidor IRC de Libera Chat ( irc.libera.chat ). Estos canales se llenan regularmente con cientos de personas que conocen muy bien Git y, a menudo, están dispuestas a ayudar.
+> Estos canales se llenan regularmente con cientos de personas que conocen muy bien Git y, a menudo, están dispuestas a ayudar.
 
 https://libera.chat/guides/connect
 
