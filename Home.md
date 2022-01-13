@@ -2,7 +2,7 @@
 
 *  Wiki desarrollada y desplegada:
 
-[![Creative Commons](https://github.com/aaron-at97/WikiDesplegada/blob/main/images/commons.png)]
+[![Creative Commons](/creativecommons.png =165x)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 Aarón Arenas | Sergi Sabaté
 ------------ | ------------
