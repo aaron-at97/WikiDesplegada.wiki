@@ -2,7 +2,7 @@
 
 * Coste para los usuarios
 
-El código fuente de Git es gratuito y todo el mundo puede descargarlo, personalizarlo y distribuirlo. Lo que proporciona a usuarios de todo el mundo acceso a tecnología móvil que antes estaba fuera desu alcance.
+El código fuente de Git es gratuito y todo el mundo puede descargarlo, personalizarlo y distribuirlo. Lo que proporciona a usuarios de todo el mundo acceso a tecnología móvil que antes estaba fuera de su alcance.
 
 ## Licencias y sus implicaciones
 
