@@ -1,9 +1,10 @@
 # Git documentació
 
+*  Autores
 
 Aarón Arenas | Sergi Sabate
 ------------ | ------------
-https://github.com/aaron-at97 | https://github.com/
+https://github.com/aaron-at97 | https://github.com/sergisabate
 
 *  Descripción del Proyecto
 
