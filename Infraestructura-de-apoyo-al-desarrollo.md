@@ -4,7 +4,10 @@
 > https://github.com/git/git
 
 ## Mecanismos de comunicación
-
+Lista correo https://groups.google.com/g/git-for-windows
+Bug Reporting
+Reporting Security Issues
+Boletin informativo
 
 
 ## Herramientas de documentación
