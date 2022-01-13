@@ -7,18 +7,20 @@
 
 * Lista correo
 
-> https://github.com/git-for-windows/git/issues
+> [Git para la lista de correo de Windows](https://groups.google.com/g/git-for-windows)
 
-> https://groups.google.com/g/git-users
+> [Git para el rastreador de errores de Windows](https://github.com/git-for-windows/git/issues)
 
-> https://groups.google.com/g/git-packagers
+> [Lista de correo de usuarios de Git](https://groups.google.com/g/git-users)
 
-> https://groups.google.com/g/git-for-windows
+> [Lista de correo de empaquetadores de Git](https://groups.google.com/g/git-packagers)
 
 * Informe de errores
-> https://github.com/git/git-scm.com/issues
+
+> [rastreador de problemas](https://github.com/git/git-scm.com/issues)
 
 * Informes de problemas de seguridad
+
 > Los problemas que son relevantes para la seguridad deben divulgarse de forma privada a la lista de correo. 
 > Gmail de contacto: git-security@googlegroups.com
 * Boletin informativo
