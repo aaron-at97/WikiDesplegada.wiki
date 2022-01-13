@@ -1,8 +1,10 @@
 # Git documentació
 
-*  Autores
+*  Wiki desarrollada y desplegada:
 
-Aarón Arenas | Sergi Sabate
+[![Creative Commons](/creativecommons.png =165x)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+Aarón Arenas | Sergi Sabaté
 ------------ | ------------
 https://github.com/aaron-at97 | https://github.com/sergisabate
 
