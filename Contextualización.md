@@ -45,12 +45,10 @@ Para su criterio de diseño, especificó que el parcheo no debería tomar más d
 
 | Versión | Fecha de lanzamiento original | Última versión (parche) | Fecha de lanzamiento (del parche) | Cambios notables |			
 |---|---|---|---|---| 
-| 2,31 | 2021-03-15 | 2.31.1 | 2021-04-02 
-|
-* git difftool adds --skip-to option 
-* --format enhancements for machine readable 
-* git pull warning to specify rebase or merge 
-|
+| 2,31 | 2021-03-15 | 2.31.1 | 2021-04-02 | <ul><li>git difftool adds --skip-to option 
+</li><li>--format enhancements for machine readable 
+</li><li>git pull warning to specify rebase or merge 
+</li></ul> |
 | 2,32 | 06/06/2021 | - | - |  - |	
 | 2,33 | 2021-08-16 | 2.33.1 | 2021-10-12 | - | 
 | 2,34 | 15/11/2021 | - | - |  - |
