@@ -12,7 +12,7 @@ Git, y en general un sistema de control de versiones, tiene dos objetivos princi
 
 * Gestión distribuida. Al igual que Darcs, BitKeeper, Mercurial, SVK, Bazaar y Monotone, Git le da a cada programador una copia local del historial del desarrollo entero, y los cambios se propagan entre los repositorios locales. Los cambios se importan como ramas adicionales y pueden ser fusionados en la misma manera que se hace con la rama local.
 
-* Los almacenes de información pueden publicarse por HTTP, FTP, rsync o mediante un protocolo nativo, ya sea a través de una conexión TCP/IP simple o a través de cifrado SSH. Git también puede emular servidores CVS, lo que habilita el uso de clientes CVS pre-existentes y módulos IDE para CVS pre-existentes en el acceso de repositorios Git.
+* Los almacenes de información pueden publicarse por HTTP, FTP, rsync o mediante un protocolo nativo.
 
 * Los repositorios Subversion y svk se pueden usar directamente con git-svn.
 
