@@ -26,8 +26,6 @@ Git, y en general un sistema de control de versiones, tiene dos objetivos princi
 
 * Realmacenamiento periódico en paquetes (ficheros). Esto es relativamente eficiente para escritura de cambios y relativamente ineficiente para lectura si el reempaquetado (con base en diferencias) no ocurre cada cierto tiempo.
 
-* Compatibilidad con Github y Microsoft Visual Studio Code
-
 ## Un poco de historia
 
 El desarrollo de Git comenzó en abril de 2005, después de que muchos desarrolladores del kernel de Linux renunciaran al acceso a BitKeeper , un sistema de gestión de control de fuente (SCM) propietario que habían estado usando para mantener el proyecto desde 2002. El copyright El titular de BitKeeper, Larry McVoy , había retirado el uso gratuito del producto después de afirmar que Andrew Tridgell había creado SourcePuller mediante ingeniería inversa de los protocolos de BitKeeper. El mismo incidente también estimuló la creación de otro sistema de control de versiones, Mercurial.
