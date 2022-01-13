@@ -43,7 +43,7 @@ La documentación es excepcional y para nada escasa, ya que incluye libros, tuto
 
 * Contribuyendo a Git
 
-> El directorio de documentación https://github.com/git/git/tree/master/Documentationen. El código fuente de Git tiene varios archivos de interés para los desarrolladores que buscan ayudar a contribuir. Después de leer las pautas de codificación , puede aprender cómo enviar parches . Si recién está comenzando, puede leer el tutorial Mi primera contribución . Hay un tutorial para los mantenedores de Git https://github.com/git/git/blob/master/Documentation/howto/maintain-git.txt
+> [Directorio de documentación.]( https://github.com/git/git/tree/master/Documentationen) El código fuente de Git tiene varios archivos de interés para los desarrolladores que buscan ayudar a contribuir. Después de leer las pautas de codificación , puede aprender cómo enviar parches . Si recién está comenzando, puede leer el tutorial Mi primera contribución . Hay un [tutorial para los mantenedores de Git.]( https://github.com/git/git/blob/master/Documentation/howto/maintain-git.txt) 
 
 ## Herramienta de control de versiones
 
