@@ -61,4 +61,4 @@ La documentación es excepcional y para nada escasa, ya que incluye libros, tuto
 
 > Si está utilizando git 2.27.0 o posterior, puede ejecutar git bugreport en el repositorio donde observó el error, lo que genera una plantilla para guiarlo a través de la escritura de un informe de error útil y recopila información de diagnóstico sobre su entorno.
 
-> Los errores relacionados con este sitio web se pueden informar en su rastreador de problemas . Los errores relacionados con el contenido del libro "Pro Git" se pueden informar en su rastreador de problemas .
+> Los errores relacionados con este sitio web se pueden informar en su rastreador de problemas . Los errores relacionados con el contenido del libro "Pro Git" se pueden informar en su rastreador de problemas.
