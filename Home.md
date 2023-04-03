@@ -21,7 +21,7 @@ https://git-scm.com/
 # Índice
 ## Contextualización
 
-* [Contextualización](/Contextualizacion)
+* [Contextualización](https://github.com/aaron-at97/WikiDesplegada/wiki/Contextualizacion)
 
 ## Sistema de negocio
 
