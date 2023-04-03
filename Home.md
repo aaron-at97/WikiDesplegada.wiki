@@ -46,7 +46,7 @@ https://git-scm.com/
 
 ## Evaluación personal final
 
-* [Evaluación personal final](https://github.com/aaron-at97/WikiDesplegada/wiki/Evaluacion-personal-final)
+* [Evaluación personal final](https://github.com/aaron-at97/WikiDesplegada/wiki/Evaluaci%C3%B3n-personal-final)
 
 ## Comparativa
 
